@@ -28,7 +28,7 @@ export const siteConfig = {
   },
 
   /** A PDF in `public/`, opened in the browser from resume buttons. */
-  resumePdf: '/deepesh-rohilla-resume.pdf',
+  resumePdf: '/portfolio/deepesh-rohilla-resume.pdf',
 
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/irdeepesh/' },

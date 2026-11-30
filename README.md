@@ -5,7 +5,7 @@
 **Full-Stack Software Engineer · React, Next.js, NestJS, PostgreSQL, MongoDB, AWS & LLM/RAG Applications**
 
 <p>
-  <a href="https://rdeepesh.github.io/" target="_blank" rel="noopener noreferrer">Live Site</a>
+  <a href="https://rdeepesh.github.io/portfolio" target="_blank" rel="noopener noreferrer">Live Site</a>
   ·
   <a href="https://www.linkedin.com/in/irdeepesh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   ·
@@ -14,11 +14,11 @@
   <a href="mailto:deepeshrohilla211@gmail.com">Email</a>
 </p>
 
-<a href="https://rdeepesh.github.io/" target="_blank" rel="noopener noreferrer">
+<a href="https://rdeepesh.github.io/portfolio" target="_blank" rel="noopener noreferrer">
   <img src="./docs/preview.png" alt="Deepesh Rohilla Portfolio — Light & Dark Theme Preview" width="100%" />
 </a>
 
-<sub>Light &amp; Dark mode preview — click the image above to open the <a href="https://rdeepesh.github.io/" target="_blank" rel="noopener noreferrer">live portfolio website</a>.</sub>
+<sub>Light &amp; Dark mode preview — click the image above to open the <a href="https://rdeepesh.github.io/portfolio" target="_blank" rel="noopener noreferrer">live portfolio website</a>.</sub>
 
 </div>
 
