@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deepesh Rohilla - Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Deepesh Rohilla is a Full-Stack Software Engineer based in India. Building web applications across frontend, backend, APIs, and integrations."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0d0c" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/hanken-grotesk/hanken-grotesk-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Deepesh Rohilla" />
+    <meta property="og:title" content="Deepesh Rohilla - Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="Deepesh Rohilla is a Full-Stack Software Engineer based in India. Building web applications across frontend, backend, APIs, and integrations."
+    />
+    <meta property="og:image" content="/deepesh.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (() => {
+        const storageKey = 'deepesh-theme';
+        const root = document.documentElement;
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+        let stored = null;
+
+        try {
+          stored = localStorage.getItem(storageKey);
+        } catch {}
+
+        const isDark = stored ? stored === 'dark' : systemDark.matches;
+        root.classList.toggle('dark', isDark);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root" class="flex min-h-screen flex-col"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
