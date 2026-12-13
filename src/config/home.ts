@@ -11,7 +11,7 @@ export const hero = {
 export const work = {
   eyebrow: 'Selected work',
   title: 'Selected projects',
-  text: 'Full-stack web applications across home décor, water delivery, and healthcare. Explore what each product does, my contributions, and the technologies behind it.',
+  text: 'Full-stack web applications across AI knowledge platforms, home décor, and water delivery. Explore what each product does, my contributions, and the technologies behind it.',
   /** How many featured case studies the homepage shows. */
   limit: 4,
 };

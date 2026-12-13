@@ -1,6 +1,6 @@
 import fyndecorCover from '@/assets/images/work/fyndecor/cover.jpg';
-import imprimisrxCover from '@/assets/images/work/imprimisrx/cover.jpg';
 import jaldharaCover from '@/assets/images/work/jaldharasupply/cover.jpg';
+import knowflowCover from '@/assets/images/work/knowflow/cover.png';
 
 export interface ProjectData {
   title: string;
@@ -24,6 +24,23 @@ export interface Project {
 
 const allProjects: Project[] = [
   {
+    id: 'knowflow-ai',
+    data: {
+      title: 'A RAG-based AI knowledge base and document Q&A platform',
+      client: 'KNOWFLOW AI',
+      summary:
+        'A personal full-stack RAG platform where users upload documents to build knowledge bases and ask questions with Gemini-powered answers and inline source citations.',
+      year: 2026,
+      services: ['NestJS', 'PostgreSQL', 'Prisma', 'Gemini API', 'Docker', 'React', 'Tailwind CSS'],
+      cover: knowflowCover,
+      coverAlt: 'KnowFlow AI knowledge base chat interface showing document upload, AI answers with source citations, and sources panel',
+      tint: '#7467FF',
+      order: 1,
+      featured: true,
+      url: 'https://github.com/rdeepesh/KnowFlow-AI',
+    },
+  },
+  {
     id: 'fyndecor',
     data: {
       title: 'A full-stack website for customized home décor',
@@ -35,7 +52,7 @@ const allProjects: Project[] = [
       cover: fyndecorCover,
       coverAlt: 'FynDecor homepage showcasing curtain and blind stitching services in Delhi NCR',
       tint: '#ebd8f8',
-      order: 1,
+      order: 2,
       featured: true,
       url: 'https://fyndecor.com/',
     },
@@ -52,26 +69,9 @@ const allProjects: Project[] = [
       cover: jaldharaCover,
       coverAlt: 'Jal Dhara Supply homepage showing water subscription app preview, delivery options, and mobile UI',
       tint: '#cce9f8',
-      order: 2,
-      featured: true,
-      url: 'https://www.jaldharasupply.com/',
-    },
-  },
-  {
-    id: 'imprimisrx',
-    data: {
-      title: 'A web portal for prescribers and doctors',
-      client: 'IMPRIMISRX PRESCRIBER PORTAL',
-      summary:
-        'The portal gives prescribers and doctors a place to access their accounts and manage online prescription workflows.',
-      year: 2023,
-      services: ['TypeScript', 'Next.js', 'React', 'Redux', 'MUI', 'Axios', 'React-Toastify'],
-      cover: imprimisrxCover,
-      coverAlt: 'ImprimisRx Prescriber Portal login screen for physicians and staff',
-      tint: '#cde9ee',
       order: 3,
       featured: true,
-      url: 'https://prescribe.imprimisrx.com/',
+      url: 'https://www.jaldharasupply.com/',
     },
   },
 ];
